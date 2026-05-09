@@ -12,7 +12,6 @@ import {
   useMediaQuery,
   Zoom,
 } from '@mui/material';
-import { TOptions } from 'i18next';
 import React, { ChangeEvent, RefObject, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Colors, CommandResponse } from './ImportClusters';
@@ -417,7 +416,7 @@ const SuccessView: React.FC<{
   primaryButtonStyles: SxProps<Theme>;
   secondaryButtonStyles: SxProps<Theme>;
   isMobile: boolean;
-  t: (key: string, options?: TOptions) => string;
+  t: (key: string, options?: any) => string;
 }> = ({
   theme,
   colors,
@@ -823,7 +822,7 @@ const ClusterSelectionView: React.FC<{
   primaryButtonStyles: SxProps<Theme>;
   secondaryButtonStyles: SxProps<Theme>;
   isMobile: boolean;
-  t: (key: string, options?: TOptions) => string;
+  t: (key: string, options?: any) => string;
 }> = ({
   theme,
   colors,
